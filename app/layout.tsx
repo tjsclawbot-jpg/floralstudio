@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Petal & Glass - Floral Design & Wine Workshops',
-  description: 'Join intimate floral arrangement workshops paired with natural wine tastings in Washington DC.',
+  title: 'Floral Studio Lab - Floral Design Workshops & Natural Wine',
+  description: 'Join intimate floral design workshops paired with curated natural wines in Washington DC.',
 }
 
 export default function RootLayout({
@@ -18,8 +18,8 @@ export default function RootLayout({
           <div className="container py-6">
             <div className="flex justify-between items-center">
               <div>
-                <h1 className="text-3xl font-bold text-primary">Petal & Glass</h1>
-                <p className="text-sm text-gray-600">Floral Design + Natural Wine</p>
+                <h1 className="text-3xl font-bold text-primary">Floral Studio Lab</h1>
+                <p className="text-sm text-gray-600">Floral Design Workshops + Natural Wine</p>
               </div>
               <nav className="hidden md:flex gap-8 text-sm">
                 <a href="#workshops" className="hover:text-primary transition">Workshops</a>
@@ -38,9 +38,9 @@ export default function RootLayout({
           <div className="container">
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div>
-                <h3 className="font-bold mb-3">Petal & Glass</h3>
+                <h3 className="font-bold mb-3">Floral Studio Lab</h3>
                 <p className="text-sm text-opacity-90">
-                  Intimate workshops combining floral design with natural wine appreciation.
+                  Intimate floral design workshops combining creativity with natural wine appreciation.
                 </p>
               </div>
               <div>
@@ -61,7 +61,7 @@ export default function RootLayout({
               </div>
             </div>
             <div className="border-t border-white border-opacity-20 pt-8 text-center text-sm text-opacity-75">
-              <p>&copy; 2025 Petal & Glass. All rights reserved.</p>
+              <p>&copy; 2025 Floral Studio Lab. All rights reserved.</p>
             </div>
           </div>
         </footer>

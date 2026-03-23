@@ -75,9 +75,9 @@ export default function Home() {
       {/* Hero Section */}
       <section className="bg-gradient-to-b from-primary to-primary/80 text-white py-20">
         <div className="container text-center">
-          <h2 className="text-5xl font-bold mb-4">Welcome to Petal & Glass</h2>
+          <h2 className="text-5xl font-bold mb-4">Welcome to Floral Studio Lab</h2>
           <p className="text-xl text-opacity-90 mb-8">
-            Intimate floral arrangement workshops paired with curated natural wines
+            Intimate floral design workshops paired with curated natural wines
           </p>
           <button
             onClick={() => {
@@ -131,7 +131,7 @@ export default function Home() {
         <div className="container">
           <h3 className="text-4xl font-bold text-primary mb-4 text-center">Natural Wine Pairings</h3>
           <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
-            Each workshop features a curated selection of natural wines from <strong>Plant Wine</strong>, 
+            Each Floral Studio Lab workshop features a curated selection of natural wines from <strong>Plant Wine</strong>, 
             our partner in DC's natural wine movement.
           </p>
 
