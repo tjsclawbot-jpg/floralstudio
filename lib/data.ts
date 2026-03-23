@@ -16,7 +16,7 @@ export const WORKSHOPS = [
     description: 'Join us for an evening workshop of creativity and design. Learn essential floral arrangement techniques while enjoying curated natural wine pairings from Plant Wine.',
     price: 85,
     capacity: 12,
-    image: 'https://images.unsplash.com/photo-1567423244102-d1d0a129e492?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1591083154874-18621a2c9bf0?w=600&h=400&fit=crop',
   },
   {
     id: 'sat-afternoon',
@@ -27,7 +27,7 @@ export const WORKSHOPS = [
     description: 'A comprehensive afternoon workshop covering arrangement fundamentals. Learn color theory, flower conditioning, and design principles in our floral studio lab.',
     price: 75,
     capacity: 12,
-    image: 'https://images.unsplash.com/photo-1561928612-5a9d4b5c5d1f?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1563241527-3004b8f5e2a2?w=600&h=400&fit=crop',
   },
   {
     id: 'sun-afternoon',
@@ -38,7 +38,7 @@ export const WORKSHOPS = [
     description: 'Celebrate the season with a spring flower workshop. Explore seasonal sourcing, sustainability, and creating arrangements that last in this hands-on lab session.',
     price: 85,
     capacity: 12,
-    image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1622844177509-e2f1e44d1f6e?w=600&h=400&fit=crop',
   },
 ]
 
